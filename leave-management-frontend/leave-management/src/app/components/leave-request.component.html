@@ -1,0 +1,26 @@
+<div>
+  <h3>Submit Leave Request</h3>
+  <form (ngSubmit)="submitLeave()">
+    <div>
+      <label>Leave Type *</label>
+      <input [(ngModel)]="leaveType" name="leaveType" placeholder="Leave Type" required />
+    </div>
+
+    <div>
+      <label>Start Date *</label>
+      <input [(ngModel)]="startDate" name="startDate" type="date" required />
+    </div>
+
+    <div>
+      <label>End Date *</label>
+      <input [(ngModel)]="endDate" name="endDate" type="date" required />
+    </div>
+
+    <div>
+      <label>Reason</label>
+      <input [(ngModel)]="reason" name="reason" placeholder="Reason" />
+    </div>
+
+    <button type="submit">Submit Leave</button>
+  </form>
+</div>

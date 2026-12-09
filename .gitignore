@@ -1,0 +1,24 @@
+## .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+
+## Node / Angular
+node_modules/
+.angular/
+dist/
+npm-debug.log*
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Local settings / secrets
+appsettings.Local.json
+*.env
